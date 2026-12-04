@@ -4,6 +4,11 @@ openvpn (2.6.20-0deepin10) unstable; urgency=medium
     an unspecified source address   Upstream:
     https://github.com/OpenVPN/openvpn/commit/8810a9d36cf238788aad11917a
     2a05ed7a06661e.patch
+  * fix(cve): CVE-2026-135412 (unknown) - Reject certificates with too
+    large serial numbers   Upstream:
+    https://github.com/OpenVPN/openvpn/commit/a384115456c190ec7c7ec5cdfa
+    e1624d6d196f31,https://github.com/OpenVPN/openvpn/commit/2817aa9ad93
+    33cfa5ea06623b30008681b79b139
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 04 Dec 2026 16:04:07 +0800
 
